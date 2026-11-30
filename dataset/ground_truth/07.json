@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Comcast",
+  "expected_amount_cents": 10999,
+  "expected_due_date": "2027-06-15",
+  "expected_account_hint": "ending in 4433",
+  "sample_id": "07",
+  "source_type": "email",
+  "expected_detected": true
+}

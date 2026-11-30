@@ -1,0 +1,15 @@
+{
+  "sample_id": "07",
+  "type": "medical_claim",
+  "source_type": "pdf",
+  "raw_filename": "07.pdf",
+  "expected_tier": 2,
+  "expected_detected": true,
+  "expected_fields": {
+    "cpt_codes": "99213",
+    "amounts": "125.00",
+    "patient_name": "Elena Rivera",
+    "date_of_service": "2027-05-05"
+  },
+  "sample_text": "Medical Claim Reimbursement\nPatient: Elena Rivera\nDate of service: May 5, 2027\nCPT: 99213\nEligible charges: $125.00"
+}

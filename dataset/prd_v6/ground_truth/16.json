@@ -1,0 +1,15 @@
+{
+  "sample_id": "16",
+  "type": "credit_card_statement",
+  "source_type": "pdf",
+  "raw_filename": "16.pdf",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount_due": "1250.00",
+    "minimum_payment": "40.00",
+    "due_date": "2027-07-05",
+    "account_last4": "4242"
+  },
+  "sample_text": "Bank Card Statement\nNew balance due: $1,250.00\nMinimum payment due: $40.00\nDue date: July 5, 2027\nAccount ending in 4242"
+}

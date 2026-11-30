@@ -1,0 +1,13 @@
+{
+  "sample_id": "19",
+  "type": "vehicle_inspection",
+  "source_type": "eml",
+  "raw_filename": "19.eml",
+  "expected_tier": 1,
+  "expected_detected": true,
+  "expected_fields": {
+    "due_date": "2027-11-01",
+    "location": "77 West Avenue"
+  },
+  "sample_text": "From: Metro Inspection Center\nSubject: Vehicle inspection reminder\nInspection due date: November 1, 2027. Location: 77 West Avenue."
+}

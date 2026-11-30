@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "AT&T",
+  "expected_amount_cents": 6500,
+  "expected_due_date": "2027-03-10",
+  "expected_account_hint": "ending in 7720",
+  "sample_id": "04",
+  "source_type": "email",
+  "expected_detected": true
+}

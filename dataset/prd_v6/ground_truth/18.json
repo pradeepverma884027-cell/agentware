@@ -1,0 +1,14 @@
+{
+  "sample_id": "18",
+  "type": "lease_renewal",
+  "source_type": "docusign_link",
+  "raw_filename": "18.eml",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount": "2450.00",
+    "term_months": "12",
+    "key_clauses": "no subletting; one cat permitted"
+  },
+  "sample_text": "DocuSign: Lease Renewal Agreement\nRenewal offer: $2,450 monthly for a 12-month term. Key clauses: no subletting; one cat permitted. Review and sign the agreement online."
+}

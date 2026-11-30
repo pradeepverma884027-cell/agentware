@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Spectrum",
+  "expected_amount_cents": 12499,
+  "expected_due_date": "2027-05-01",
+  "expected_account_hint": "ending in 1122",
+  "sample_id": "06",
+  "source_type": "email",
+  "expected_detected": true
+}

@@ -1,0 +1,14 @@
+{
+  "sample_id": "15",
+  "type": "water_bill",
+  "source_type": "eml",
+  "raw_filename": "15.eml",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount": "70.00",
+    "due_date": "2027-08-15",
+    "usage_gal": "6200"
+  },
+  "sample_text": "From: City Water\nSubject: Water statement\nAmount due: $70.00 by August 15, 2027. Usage: 6,200 gallons. Account ending in 7788."
+}

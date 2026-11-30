@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Wells Fargo",
+  "expected_amount_cents": 3215,
+  "expected_due_date": "2027-02-28",
+  "expected_account_hint": "ending in 9090",
+  "sample_id": "15",
+  "source_type": "email",
+  "expected_detected": true
+}

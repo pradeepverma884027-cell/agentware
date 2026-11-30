@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "State Farm",
+  "expected_amount_cents": 21000,
+  "expected_due_date": "2027-09-05",
+  "expected_account_hint": "ending in 6677",
+  "sample_id": "10",
+  "source_type": "email",
+  "expected_detected": true
+}

@@ -1,0 +1,15 @@
+fastapi>=0.115.0,<1.0
+uvicorn[standard]>=0.32.0
+sqlalchemy>=2.0.29,<2.1
+pydantic>=2.10.3,<3.0.0
+pydantic-settings>=2.6.1
+python-dotenv>=1.0.1
+httpx==0.28.1
+openai>=1.58.0
+cryptography>=46.0.0
+python-multipart>=0.0.9
+pytest>=8.3.2,<9.0
+pytest-asyncio>=0.23.7
+# Optional live-mode integrations (absent in offline cache; gracefully degraded when unconfigured):
+# clerk-backend-api>=1.8.0
+# plaid-python>=12.0.0

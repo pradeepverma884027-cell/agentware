@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Bank of America",
+  "expected_amount_cents": 7830,
+  "expected_due_date": "2027-01-15",
+  "expected_account_hint": "ending in 5678",
+  "sample_id": "14",
+  "source_type": "email",
+  "expected_detected": true
+}

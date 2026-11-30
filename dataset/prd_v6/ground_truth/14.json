@@ -1,0 +1,15 @@
+{
+  "sample_id": "14",
+  "type": "hoa_dues",
+  "source_type": "pdf",
+  "raw_filename": "14.pdf",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount": "450.00",
+    "due_date": "2027-12-01",
+    "frequency": "quarterly",
+    "account_num": "HOA-1234"
+  },
+  "sample_text": "Oak View HOA Dues Notice\nAmount due: $450.00\nDue date: December 1, 2027\nFrequency: quarterly\nAccount number: HOA-1234"
+}

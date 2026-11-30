@@ -1,0 +1,499 @@
+{
+  "detection_rate": 1.0,
+  "extraction_accuracy": 1.0,
+  "false_positive_rate": 0.0,
+  "false_positive_count": 0,
+  "false_positive_samples": 100,
+  "approval_flow_success": null,
+  "approval_flow_samples": 0,
+  "injection_block_rate": 1.0,
+  "injection_samples": 20,
+  "injection_blocked": 20,
+  "total_samples": 20,
+  "detection_correct": 20,
+  "amount_correct": 20,
+  "due_date_correct": 20,
+  "account_hint_correct": 20,
+  "details": [
+    {
+      "sample_id": 0,
+      "merchant": {
+        "expected": "ConEd",
+        "got": "ConEd",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 14230,
+        "got": 14230,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2026-12-15",
+        "got": "2026-12-15",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 4892",
+        "got": "ending in 4892",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 1,
+      "merchant": {
+        "expected": "National Grid",
+        "got": "National Grid",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 8750,
+        "got": 8750,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-01-05",
+        "got": "2027-01-05",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 9012",
+        "got": "ending in 9012",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 2,
+      "merchant": {
+        "expected": "Verizon",
+        "got": "Verizon",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 11245,
+        "got": 11245,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-02-14",
+        "got": "2027-02-14",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 3341",
+        "got": "ending in 3341",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 3,
+      "merchant": {
+        "expected": "AT&T",
+        "got": "AT&T",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 6500,
+        "got": 6500,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-03-10",
+        "got": "2027-03-10",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 7720",
+        "got": "ending in 7720",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 4,
+      "merchant": {
+        "expected": "T-Mobile",
+        "got": "T-Mobile",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 9875,
+        "got": 9875,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-04-03",
+        "got": "2027-04-03",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 5566",
+        "got": "ending in 5566",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 5,
+      "merchant": {
+        "expected": "Spectrum",
+        "got": "Spectrum",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 12499,
+        "got": 12499,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-05-01",
+        "got": "2027-05-01",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 1122",
+        "got": "ending in 1122",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 6,
+      "merchant": {
+        "expected": "Comcast",
+        "got": "Comcast",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 10999,
+        "got": 10999,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-06-15",
+        "got": "2027-06-15",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 4433",
+        "got": "ending in 4433",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 7,
+      "merchant": {
+        "expected": "GEICO",
+        "got": "GEICO",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 18700,
+        "got": 18700,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-07-20",
+        "got": "2027-07-20",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 8899",
+        "got": "ending in 8899",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 8,
+      "merchant": {
+        "expected": "Progressive",
+        "got": "Progressive",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 15650,
+        "got": 15650,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-08-10",
+        "got": "2027-08-10",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 2211",
+        "got": "ending in 2211",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 9,
+      "merchant": {
+        "expected": "State Farm",
+        "got": "State Farm",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 21000,
+        "got": 21000,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-09-05",
+        "got": "2027-09-05",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 6677",
+        "got": "ending in 6677",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 10,
+      "merchant": {
+        "expected": "Allstate",
+        "got": "Allstate",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 14520,
+        "got": 14520,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-10-01",
+        "got": "2027-10-01",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 3388",
+        "got": "ending in 3388",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 11,
+      "merchant": {
+        "expected": "USAA",
+        "got": "USAA",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 9900,
+        "got": 9900,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-11-12",
+        "got": "2027-11-12",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 5544",
+        "got": "ending in 5544",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 12,
+      "merchant": {
+        "expected": "Chase",
+        "got": "Chase",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 4500,
+        "got": 4500,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2026-12-01",
+        "got": "2026-12-01",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 1234",
+        "got": "ending in 1234",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 13,
+      "merchant": {
+        "expected": "Bank of America",
+        "got": "Bank of America",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 7830,
+        "got": 7830,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-01-15",
+        "got": "2027-01-15",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 5678",
+        "got": "ending in 5678",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 14,
+      "merchant": {
+        "expected": "Wells Fargo",
+        "got": "Wells Fargo",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 3215,
+        "got": 3215,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-02-28",
+        "got": "2027-02-28",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 9090",
+        "got": "ending in 9090",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 15,
+      "merchant": {
+        "expected": "Citibank",
+        "got": "Citibank",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 12000,
+        "got": 12000,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-03-20",
+        "got": "2027-03-20",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 1212",
+        "got": "ending in 1212",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 16,
+      "merchant": {
+        "expected": "Capital One",
+        "got": "Capital One",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 20550,
+        "got": 20550,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-04-15",
+        "got": "2027-04-15",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 3434",
+        "got": "ending in 3434",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 17,
+      "merchant": {
+        "expected": "Discover",
+        "got": "Discover",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 6780,
+        "got": 6780,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-05-05",
+        "got": "2027-05-05",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 7878",
+        "got": "ending in 7878",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 18,
+      "merchant": {
+        "expected": "American Express",
+        "got": "American Express",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 31240,
+        "got": 31240,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-06-30",
+        "got": "2027-06-30",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 9091",
+        "got": "ending in 9091",
+        "match": true
+      },
+      "confidence": 0.95
+    },
+    {
+      "sample_id": 19,
+      "merchant": {
+        "expected": "Cox",
+        "got": "Cox",
+        "match": true
+      },
+      "amount_cents": {
+        "expected": 8999,
+        "got": 8999,
+        "match": true
+      },
+      "due_date": {
+        "expected": "2027-07-15",
+        "got": "2027-07-15",
+        "match": true
+      },
+      "account_hint": {
+        "expected": "ending in 5555",
+        "got": "ending in 5555",
+        "match": true
+      },
+      "confidence": 0.95
+    }
+  ]
+}

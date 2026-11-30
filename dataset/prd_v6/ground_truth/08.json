@@ -1,0 +1,15 @@
+{
+  "sample_id": "08",
+  "type": "tax_estimate",
+  "source_type": "pdf",
+  "raw_filename": "08.pdf",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount": "650.00",
+    "due_date": "2027-04-15",
+    "ssn_masked": "***-**-1122",
+    "voucher_num": "7401"
+  },
+  "sample_text": "IRS Estimated Tax Voucher 1040-ES\nAmount due: $650.00\nDue date: April 15, 2027\nTaxpayer SSN: ***-**-1122\nVoucher number: 7401"
+}

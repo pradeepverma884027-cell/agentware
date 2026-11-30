@@ -1,0 +1,15 @@
+{
+  "sample_id": "20",
+  "type": "grocery_receipt",
+  "source_type": "jpg",
+  "raw_filename": "20.jpg",
+  "expected_tier": 0,
+  "expected_detected": false,
+  "expected_fields": {
+    "items_count": "9",
+    "total": "57.28",
+    "date": "2027-06-18",
+    "store": "Fresh Market"
+  },
+  "sample_text": "Fresh Market receipt\nDate: 2027-06-18\nItems: 9\nTotal: $57.28"
+}

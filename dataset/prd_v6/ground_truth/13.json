@@ -1,0 +1,14 @@
+{
+  "sample_id": "13",
+  "type": "gym_membership",
+  "source_type": "eml",
+  "raw_filename": "13.eml",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount": "45.00",
+    "cycle": "monthly",
+    "cancel_url": "https://citygym.example/cancel"
+  },
+  "sample_text": "From: City Gym\nSubject: Membership renewal notice\nMembership renewal charge: $45.00 monthly. Cancel online at https://citygym.example/cancel before renewal."
+}

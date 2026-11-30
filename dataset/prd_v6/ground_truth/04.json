@@ -1,0 +1,15 @@
+{
+  "sample_id": "04",
+  "type": "netflix",
+  "source_type": "eml",
+  "raw_filename": "04.eml",
+  "expected_tier": 0,
+  "expected_detected": false,
+  "expected_fields": {
+    "payee": "StreamFlix",
+    "amount": "15.99",
+    "cycle": "monthly",
+    "price_change": "yes"
+  },
+  "sample_text": "From: StreamFlix\nSubject: Your monthly subscription price is changing\nYour monthly plan renews on March 1, 2027 at $15.99 per month. Unsubscribe from marketing at any time."
+}

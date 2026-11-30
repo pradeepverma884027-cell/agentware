@@ -1,0 +1,15 @@
+{
+  "sample_id": "05",
+  "type": "spotify",
+  "source_type": "eml",
+  "raw_filename": "05.eml",
+  "expected_tier": 0,
+  "expected_detected": false,
+  "expected_fields": {
+    "payee": "Soundify",
+    "amount": "11.99",
+    "cycle": "monthly",
+    "plan_type": "Individual"
+  },
+  "sample_text": "From: Soundify\nSubject: Your music plan\nYour Individual plan renews monthly on April 3, 2027 for $11.99. Manage preferences online."
+}

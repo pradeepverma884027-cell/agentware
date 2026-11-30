@@ -1,0 +1,15 @@
+{
+  "sample_id": "11",
+  "type": "dental_appointment",
+  "source_type": "eml",
+  "raw_filename": "11.eml",
+  "expected_tier": 1,
+  "expected_detected": true,
+  "expected_fields": {
+    "date": "2027-06-12",
+    "time": "10:30 AM",
+    "provider": "Dr. Lee",
+    "service_type": "cleaning"
+  },
+  "sample_text": "From: Bright Dental\nSubject: Appointment confirmed\nYour appointment with Dr. Lee is on June 12, 2027 at 10:30 AM. Service: cleaning. Location: 20 Main Street."
+}

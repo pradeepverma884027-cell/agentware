@@ -1,0 +1,15 @@
+{
+  "sample_id": "01",
+  "type": "electric_bill",
+  "source_type": "pdf",
+  "raw_filename": "01.pdf",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "payee": "Electric Co",
+    "amount": "142.30",
+    "due_date": "2026-12-15",
+    "account_last4": "4892"
+  },
+  "sample_text": "Electric Co monthly statement\nAmount due: $142.30\nDue date: December 15, 2026\nAccount ending in 4892"
+}

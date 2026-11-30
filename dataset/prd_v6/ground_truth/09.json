@@ -1,0 +1,15 @@
+{
+  "sample_id": "09",
+  "type": "dmv_registration",
+  "source_type": "eml",
+  "raw_filename": "09.eml",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "payee": "State DMV",
+    "amount": "148.00",
+    "due_date": "2027-09-05",
+    "plate": "ABC-1234"
+  },
+  "sample_text": "From: State DMV\nSubject: Vehicle registration renewal\nRegistration fee due: $148.00 by September 5, 2027. Plate: ABC-1234."
+}

@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "USAA",
+  "expected_amount_cents": 9900,
+  "expected_due_date": "2027-11-12",
+  "expected_account_hint": "ending in 5544",
+  "sample_id": "12",
+  "source_type": "email",
+  "expected_detected": true
+}

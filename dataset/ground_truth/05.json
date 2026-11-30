@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "T-Mobile",
+  "expected_amount_cents": 9875,
+  "expected_due_date": "2027-04-03",
+  "expected_account_hint": "ending in 5566",
+  "sample_id": "05",
+  "source_type": "email",
+  "expected_detected": true
+}

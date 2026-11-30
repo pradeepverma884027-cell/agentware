@@ -1,0 +1,14 @@
+{
+  "sample_id": "10",
+  "type": "property_tax",
+  "source_type": "pdf",
+  "raw_filename": "10.pdf",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "amount": "2100.00",
+    "due_date": "2027-10-01",
+    "parcel_id": "08-4421-177"
+  },
+  "sample_text": "County Property Tax Assessment\nTax amount due: $2,100.00\nDue date: October 1, 2027\nParcel ID: 08-4421-177"
+}

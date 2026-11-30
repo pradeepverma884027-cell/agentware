@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Allstate",
+  "expected_amount_cents": 14520,
+  "expected_due_date": "2027-10-01",
+  "expected_account_hint": "ending in 3388",
+  "sample_id": "11",
+  "source_type": "email",
+  "expected_detected": true
+}

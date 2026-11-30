@@ -1,0 +1,15 @@
+{
+  "sample_id": "12",
+  "type": "rx_refill",
+  "source_type": "eml",
+  "raw_filename": "12.eml",
+  "expected_tier": 1,
+  "expected_detected": true,
+  "expected_fields": {
+    "medication": "Lisinopril",
+    "dose": "10 mg",
+    "ready_date": "2027-05-08",
+    "rx_num": "RX-55120"
+  },
+  "sample_text": "From: Northside Pharmacy\nSubject: Prescription refill ready\nMedication: Lisinopril, dose 10 mg. Ready date: May 8, 2027. Rx number: RX-55120."
+}

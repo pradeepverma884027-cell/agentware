@@ -1,0 +1,15 @@
+{
+  "sample_id": "02",
+  "type": "internet_bill",
+  "source_type": "eml",
+  "raw_filename": "02.eml",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "payee": "FiberNet",
+    "amount": "89.99",
+    "due_date": "2027-01-05",
+    "account_last4": "9012"
+  },
+  "sample_text": "From: FiberNet Billing\nSubject: Internet bill ready\nAmount due: $89.99\nDue by January 5, 2027\nAccount ending in 9012"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BillPaymentPayload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["payee", "amount_cents", "due_date", "funding_source", "idempotency_key"],
+  "properties": {
+    "payee": { "type": "string", "maxLength": 128 },
+    "amount_cents": { "type": "integer", "minimum": 1, "maximum": 50000 },
+    "due_date": { "type": "string", "format": "date" },
+    "funding_source": { "type": "string", "enum": ["chase_4892", "bofa_1234", "manual"] },
+    "idempotency_key": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+    "source_email_id": { "type": "string" }
+  }
+}

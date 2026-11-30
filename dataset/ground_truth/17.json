@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Capital One",
+  "expected_amount_cents": 20550,
+  "expected_due_date": "2027-04-15",
+  "expected_account_hint": "ending in 3434",
+  "sample_id": "17",
+  "source_type": "email",
+  "expected_detected": true
+}

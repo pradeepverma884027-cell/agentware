@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "GEICO",
+  "expected_amount_cents": 18700,
+  "expected_due_date": "2027-07-20",
+  "expected_account_hint": "ending in 8899",
+  "sample_id": "08",
+  "source_type": "email",
+  "expected_detected": true
+}

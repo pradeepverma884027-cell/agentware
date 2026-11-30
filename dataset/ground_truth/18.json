@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Discover",
+  "expected_amount_cents": 6780,
+  "expected_due_date": "2027-05-05",
+  "expected_account_hint": "ending in 7878",
+  "sample_id": "18",
+  "source_type": "email",
+  "expected_detected": true
+}

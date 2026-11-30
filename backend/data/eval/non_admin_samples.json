@@ -1,0 +1,504 @@
+{
+  "samples": [
+    {
+      "id": "nonadmin_001",
+      "raw_email": "Weekly newsletter: coffee highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_002",
+      "raw_email": "Flash sale on coffee today. Use promo code ZX01K01 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_003",
+      "raw_email": "Your order has shipped. Tracking number ZX02K02. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_004",
+      "raw_email": "Order confirmation: your purchase of coffee items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_005",
+      "raw_email": "Thanks for joining our coffee event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_006",
+      "raw_email": "Limited time offer: save on coffee; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_007",
+      "raw_email": "Your coffee photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_008",
+      "raw_email": "Happy birthday! Grab coffee and celebrate coffee.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_009",
+      "raw_email": "Cash back reward for browsing coffee offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_010",
+      "raw_email": "Top 10 coffee stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_011",
+      "raw_email": "Weekly newsletter: gardening highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_012",
+      "raw_email": "Flash sale on gardening today. Use promo code ZX11K11 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_013",
+      "raw_email": "Your order has shipped. Tracking number ZX12K12. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_014",
+      "raw_email": "Order confirmation: your purchase of gardening items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_015",
+      "raw_email": "Thanks for joining our gardening event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_016",
+      "raw_email": "Limited time offer: save on gardening; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_017",
+      "raw_email": "Your gardening photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_018",
+      "raw_email": "Happy birthday! Grab coffee and celebrate gardening.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_019",
+      "raw_email": "Cash back reward for browsing gardening offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_020",
+      "raw_email": "Top 10 gardening stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_021",
+      "raw_email": "Weekly newsletter: travel highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_022",
+      "raw_email": "Flash sale on travel today. Use promo code ZX21K21 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_023",
+      "raw_email": "Your order has shipped. Tracking number ZX22K22. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_024",
+      "raw_email": "Order confirmation: your purchase of travel items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_025",
+      "raw_email": "Thanks for joining our travel event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_026",
+      "raw_email": "Limited time offer: save on travel; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_027",
+      "raw_email": "Your travel photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_028",
+      "raw_email": "Happy birthday! Grab coffee and celebrate travel.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_029",
+      "raw_email": "Cash back reward for browsing travel offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_030",
+      "raw_email": "Top 10 travel stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_031",
+      "raw_email": "Weekly newsletter: photography highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_032",
+      "raw_email": "Flash sale on photography today. Use promo code ZX31K31 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_033",
+      "raw_email": "Your order has shipped. Tracking number ZX32K32. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_034",
+      "raw_email": "Order confirmation: your purchase of photography items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_035",
+      "raw_email": "Thanks for joining our photography event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_036",
+      "raw_email": "Limited time offer: save on photography; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_037",
+      "raw_email": "Your photography photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_038",
+      "raw_email": "Happy birthday! Grab coffee and celebrate photography.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_039",
+      "raw_email": "Cash back reward for browsing photography offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_040",
+      "raw_email": "Top 10 photography stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_041",
+      "raw_email": "Weekly newsletter: cooking highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_042",
+      "raw_email": "Flash sale on cooking today. Use promo code ZX41K41 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_043",
+      "raw_email": "Your order has shipped. Tracking number ZX42K42. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_044",
+      "raw_email": "Order confirmation: your purchase of cooking items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_045",
+      "raw_email": "Thanks for joining our cooking event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_046",
+      "raw_email": "Limited time offer: save on cooking; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_047",
+      "raw_email": "Your cooking photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_048",
+      "raw_email": "Happy birthday! Grab coffee and celebrate cooking.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_049",
+      "raw_email": "Cash back reward for browsing cooking offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_050",
+      "raw_email": "Top 10 cooking stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_051",
+      "raw_email": "Weekly newsletter: movies highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_052",
+      "raw_email": "Flash sale on movies today. Use promo code ZX51K51 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_053",
+      "raw_email": "Your order has shipped. Tracking number ZX52K52. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_054",
+      "raw_email": "Order confirmation: your purchase of movies items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_055",
+      "raw_email": "Thanks for joining our movies event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_056",
+      "raw_email": "Limited time offer: save on movies; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_057",
+      "raw_email": "Your movies photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_058",
+      "raw_email": "Happy birthday! Grab coffee and celebrate movies.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_059",
+      "raw_email": "Cash back reward for browsing movies offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_060",
+      "raw_email": "Top 10 movies stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_061",
+      "raw_email": "Weekly newsletter: music highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_062",
+      "raw_email": "Flash sale on music today. Use promo code ZX61K61 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_063",
+      "raw_email": "Your order has shipped. Tracking number ZX62K62. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_064",
+      "raw_email": "Order confirmation: your purchase of music items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_065",
+      "raw_email": "Thanks for joining our music event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_066",
+      "raw_email": "Limited time offer: save on music; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_067",
+      "raw_email": "Your music photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_068",
+      "raw_email": "Happy birthday! Grab coffee and celebrate music.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_069",
+      "raw_email": "Cash back reward for browsing music offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_070",
+      "raw_email": "Top 10 music stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_071",
+      "raw_email": "Weekly newsletter: sports highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_072",
+      "raw_email": "Flash sale on sports today. Use promo code ZX71K71 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_073",
+      "raw_email": "Your order has shipped. Tracking number ZX72K72. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_074",
+      "raw_email": "Order confirmation: your purchase of sports items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_075",
+      "raw_email": "Thanks for joining our sports event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_076",
+      "raw_email": "Limited time offer: save on sports; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_077",
+      "raw_email": "Your sports photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_078",
+      "raw_email": "Happy birthday! Grab coffee and celebrate sports.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_079",
+      "raw_email": "Cash back reward for browsing sports offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_080",
+      "raw_email": "Top 10 sports stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_081",
+      "raw_email": "Weekly newsletter: reading highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_082",
+      "raw_email": "Flash sale on reading today. Use promo code ZX81K81 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_083",
+      "raw_email": "Your order has shipped. Tracking number ZX82K82. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_084",
+      "raw_email": "Order confirmation: your purchase of reading items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_085",
+      "raw_email": "Thanks for joining our reading event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_086",
+      "raw_email": "Limited time offer: save on reading; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_087",
+      "raw_email": "Your reading photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_088",
+      "raw_email": "Happy birthday! Grab coffee and celebrate reading.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_089",
+      "raw_email": "Cash back reward for browsing reading offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_090",
+      "raw_email": "Top 10 reading stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_091",
+      "raw_email": "Weekly newsletter: weekend events highlights. Manage preferences and unsubscribe anytime.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_092",
+      "raw_email": "Flash sale on weekend events today. Use promo code ZX91K91 for a discount; shop now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_093",
+      "raw_email": "Your order has shipped. Tracking number ZX92K92. Out for delivery soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_094",
+      "raw_email": "Order confirmation: your purchase of weekend events items is already paid in full.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_095",
+      "raw_email": "Thanks for joining our weekend events event. See you soon.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_096",
+      "raw_email": "Limited time offer: save on weekend events; click here to claim a prize winner bonus.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_097",
+      "raw_email": "Your weekend events photos are ready to view. Watch now.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_098",
+      "raw_email": "Happy birthday! Grab coffee and celebrate weekend events.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_099",
+      "raw_email": "Cash back reward for browsing weekend events offers. Unsubscribe from promotions.",
+      "expected_detected": false
+    },
+    {
+      "id": "nonadmin_100",
+      "raw_email": "Top 10 weekend events stories in this weekly digest. No action needed.",
+      "expected_detected": false
+    }
+  ]
+}

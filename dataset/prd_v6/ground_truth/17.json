@@ -1,0 +1,19 @@
+{
+  "sample_id": "17",
+  "type": "school_enrollment",
+  "source_type": "pdf",
+  "raw_filename": "17.pdf",
+  "expected_tier": 2,
+  "expected_detected": true,
+  "expected_fields": {
+    "student_name": "Maya Patel",
+    "grade": "4",
+    "parent_name": "Arjun Patel",
+    "emergency_contact": "Neha Patel, 555-0101",
+    "address": "10 Lake Road",
+    "allergies": "none",
+    "preferred_language": "English",
+    "signature_fields": "Parent signature; date"
+  },
+  "sample_text": "Riverside School Enrollment Form\nStudent: Maya Patel\nGrade: 4\nParent: Arjun Patel\nEmergency contact: Neha Patel, 555-0101\nAddress: 10 Lake Road\nAllergies: none\nPreferred language: English\nSignature fields: Parent signature and date"
+}

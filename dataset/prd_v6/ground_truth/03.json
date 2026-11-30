@@ -1,0 +1,15 @@
+{
+  "sample_id": "03",
+  "type": "phone_bill",
+  "source_type": "eml",
+  "raw_filename": "03.eml",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "payee": "Mobile One",
+    "amount": "112.45",
+    "due_date": "2027-02-14",
+    "device_payment": "32.00"
+  },
+  "sample_text": "From: Mobile One\nSubject: Monthly phone statement\nPayment due: $112.45 on February 14, 2027. Device payment: $32.00. Account ending in 3341."
+}

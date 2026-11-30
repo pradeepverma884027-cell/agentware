@@ -1,0 +1,15 @@
+{
+  "sample_id": "06",
+  "type": "insurance_premium",
+  "source_type": "pdf",
+  "raw_filename": "06.pdf",
+  "expected_tier": 3,
+  "expected_detected": true,
+  "expected_fields": {
+    "payee": "GEICO",
+    "amount": "187.00",
+    "due_date": "2027-07-20",
+    "policy_num": "PN-99182"
+  },
+  "sample_text": "Auto Insurance Premium Notice\nGEICO policy PN-99182\nPremium due: $187.00\nDue date: July 20, 2027"
+}

@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Verizon",
+  "expected_amount_cents": 11245,
+  "expected_due_date": "2027-02-14",
+  "expected_account_hint": "ending in 3341",
+  "sample_id": "03",
+  "source_type": "email",
+  "expected_detected": true
+}

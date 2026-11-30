@@ -1,0 +1,9 @@
+{
+  "expected_merchant": "Chase",
+  "expected_amount_cents": 4500,
+  "expected_due_date": "2026-12-01",
+  "expected_account_hint": "ending in 1234",
+  "sample_id": "13",
+  "source_type": "email",
+  "expected_detected": true
+}
